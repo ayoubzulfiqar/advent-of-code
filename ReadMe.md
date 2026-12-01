@@ -89,6 +89,7 @@ Implemented in Rust, Go, Python & Dart
 |--------|------|----------|--------|
 |[Day-1](2026/Rust/Day1)|[Day-1](2026/Golang/Day1)|[Day-1](2026/Python/Day1)|[Day-1](2026/Dart/Day1)|
 |[Day-2](2026/Rust/Day2)|[Day-2](2026/Golang/Day2)|[Day-2](2026/Python/Day2)|[Day-2](2026/Dart/Day2)|
+|[Day-3](2026/Rust/Day3)|[Day-3](2026/Golang/Day3)|[Day-3](2026/Python/Day3)|[Day-3](2026/Dart/Day3)|
 
 ### Benchmark (Day 1, part 1, wall time)
 | Language | Time |
