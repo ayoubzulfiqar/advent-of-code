@@ -9,7 +9,7 @@ int divFloor(int a, int b) {
 void main() {
   final data = File('input.txt').readAsBytesSync();
   final vec = List<int>.filled(1 << 16, 0);
-  final grid = <int>[];
+  var grid = <int>[];
   int x = 0, y = 0;
   for (final w in data) {
     if (w == 10) {
@@ -23,6 +23,7 @@ void main() {
       x++;
     }
   }
+  grid = grid.reversed.toList();
   int total = 0;
   final n = grid.length;
   for (int gi = 0; gi < n; gi++) {

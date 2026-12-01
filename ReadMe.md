@@ -1,5 +1,17 @@
 # **Advent of Code**
 
+## Advent of Code 2026
+
+Implemented in Rust, Go, Python & Dart
+
+|**Rust**|**Go**|**Python**|**Dart**|
+|--------|------|----------|--------|
+|[Day-1](2026/Rust/Day1)|[Day-1](2026/Golang/Day1)|[Day-1](2026/Python/Day1)|[Day-1](2026/Dart/Day1)|
+|[Day-2](2026/Rust/Day2)|[Day-2](2026/Golang/Day2)|[Day-2](2026/Python/Day2)|[Day-2](2026/Dart/Day2)|
+|[Day-3](2026/Rust/Day3)|[Day-3](2026/Golang/Day3)|[Day-3](2026/Python/Day3)|[Day-3](2026/Dart/Day3)|
+
+---
+
 ## Adevnt of Code 2025
 
 Implementing in Go & Pyhton & Dart
@@ -78,23 +90,3 @@ Implemented in Go, TypeScript & Dart
 |[Day-25](2023/Go/Day25)|[Day-25](2023/Dart/Day25)|[Day-25](2023/TypeScript/Day25)|
 
 ---
-
----
-
-## Advent of Code 2026
-
-Implemented in Rust, Go, Python & Dart
-
-|**Rust**|**Go**|**Python**|**Dart**|
-|--------|------|----------|--------|
-|[Day-1](2026/Rust/Day1)|[Day-1](2026/Golang/Day1)|[Day-1](2026/Python/Day1)|[Day-1](2026/Dart/Day1)|
-|[Day-2](2026/Rust/Day2)|[Day-2](2026/Golang/Day2)|[Day-2](2026/Python/Day2)|[Day-2](2026/Dart/Day2)|
-|[Day-3](2026/Rust/Day3)|[Day-3](2026/Golang/Day3)|[Day-3](2026/Python/Day3)|[Day-3](2026/Dart/Day3)|
-
-### Benchmark (Day 1, part 1, wall time)
-| Language | Time |
-|----------|------|
-| Rust | ~0.00s |
-| Python | ~0.02s |
-| Go | ~0.06s |
-| Dart | ~0.41s |

@@ -30,6 +30,10 @@ func main() {
 			x++
 		}
 	}
+	// Haskell grid is built in reverse encounter order
+	for i, j := 0, len(grid)-1; i < j; i, j = i+1, j-1 {
+		grid[i], grid[j] = grid[j], grid[i]
+	}
 	total := 0
 	n := len(grid)
 	for gi := 0; gi < n; gi++ {

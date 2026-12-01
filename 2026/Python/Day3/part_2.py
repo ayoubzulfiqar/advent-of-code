@@ -42,6 +42,7 @@ def main():
                 total += 1
         total += find_more(rest)
         return total
+    grid.reverse()
     evens = [p for p in grid if ((p >> 8) - (p & 255)) % 2 == 0]
     odds = [p for p in grid if ((p >> 8) - (p & 255)) % 2 != 0]
     res = find_more(evens) + find_more(odds)

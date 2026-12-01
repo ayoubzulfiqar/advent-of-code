@@ -14,7 +14,7 @@ fn main() {
             x += 1;
         } else if w == b'.' { x += 1; }
     }
-    let mut total: i64 = 0;
+    grid.reverse();
     // evens
     for gi in 0..grid.len() {
         let p0 = grid[gi];
@@ -52,6 +52,5 @@ fn main() {
         }
     }
     // find_more also recurses on rest; above already covers all pairs gi<gj? Need all p0 with all p' in rest, which is gi<gj if grid order. But find_more(ps) called on ps (rest) recursively means for each starting element. Our double loop gi over all and gj>gi covers each unordered pair once with p0=grid[gi], p'=grid[gj]. Good.
-    let _ = total;
     println!("result = {}", total2);
 }
