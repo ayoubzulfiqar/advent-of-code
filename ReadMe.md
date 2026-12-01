@@ -10,6 +10,7 @@ Implemented in Rust, Go, Python & Dart
 |[Day-2](2026/Rust/Day2)|[Day-2](2026/Golang/Day2)|[Day-2](2026/Python/Day2)|[Day-2](2026/Dart/Day2)|
 |[Day-3](2026/Rust/Day3)|[Day-3](2026/Golang/Day3)|[Day-3](2026/Python/Day3)|[Day-3](2026/Dart/Day3)|
 |[Day-4](2026/Rust/Day4)|[Day-4](2026/Golang/Day4)|[Day-4](2026/Python/Day4)|[Day-4](2026/Dart/Day4)|
+|[Day-5](2026/Rust/Day5)|[Day-5](2026/Golang/Day5)|[Day-5](2026/Python/Day5)|[Day-5](2026/Dart/Day5)|
 
 ---
 
